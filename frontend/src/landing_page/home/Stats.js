@@ -1,6 +1,6 @@
 import React from "react";
 
-function Stats() {
+function Starts() {
   return (
     <div className="container p-3">
       <div className="row p-5">
@@ -29,14 +29,14 @@ function Stats() {
           </p>
         </div>
         <div className="col-6 p-5">
-          <img src="media/images/ecosystem.png" style={{ width: "90%" }} />
+          <img src="media\ecosystem.png" style={{ width: "95%" }} />
           <div className="text-center">
             <a href="" className="mx-5" style={{ textDecoration: "none" }}>
-              Explore our products{" "}
+              Explore out products{" "}
               <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
             </a>
             <a href="" style={{ textDecoration: "none" }}>
-              Try Kite demo{" "}
+              Try kite demo{" "}
               <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
             </a>
           </div>
@@ -46,4 +46,4 @@ function Stats() {
   );
 }
 
-export default Stats;
+export default Starts;
